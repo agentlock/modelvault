@@ -1,0 +1,812 @@
+[
+  {
+    "id": "allu_arjun",
+    "displayName": "Allu Arjun",
+    "category": "Iconic",
+    "monogram": "AA",
+    "accentRgb": 16347926,
+    "isNew": true,
+    "icon": "Assets/ModelIcons/allu_arjun.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/allu_arjun/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "among_us",
+    "displayName": "Among Us",
+    "category": "Sci-Fi",
+    "monogram": "AU",
+    "accentRgb": 15680580,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/among_us.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/among_us/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "anime_hero_boy",
+    "displayName": "Anime Hero Boy",
+    "category": "Anime",
+    "monogram": "AH",
+    "accentRgb": 1096065,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/anime_hero_boy/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "anime_shadow_girl",
+    "displayName": "Anime Shadow Girl",
+    "category": "Anime",
+    "monogram": "AS",
+    "accentRgb": 15485081,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/anime_shadow_girl/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "batman",
+    "displayName": "Batman",
+    "category": "Action",
+    "monogram": "BM",
+    "accentRgb": 16096779,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/batman/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "big_smoke",
+    "displayName": "Big Smoke",
+    "category": "Action",
+    "monogram": "BS",
+    "accentRgb": 16096779,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/big_smoke.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_66.ZtcfAku2071~2FVWEx2SKzLedYp~2F8~3D",
+        "plainBytes": 1895777,
+        "path": "Models/big_smoke/optionalab_avatar_66.ZtcfAku2071~2FVWEx2SKzLedYp~2F8~3D"
+      },
+      {
+        "bundleFileName": "optionalab_avatar_66.~2FgZGUNE8yrNe5kuEQXPUJLuAIXs~3D",
+        "plainBytes": 1895777,
+        "path": "Models/big_smoke/optionalab_avatar_66.~2FgZGUNE8yrNe5kuEQXPUJLuAIXs~3D"
+      },
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/big_smoke/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "blue_cartoon",
+    "displayName": "Blue Cartoon",
+    "category": "Cartoon",
+    "monogram": "BC",
+    "accentRgb": 3718648,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/blue_cartoon/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "cartoon_grandpa",
+    "displayName": "Cartoon Grandpa",
+    "category": "Cartoon",
+    "monogram": "GP",
+    "accentRgb": 16347926,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/cartoon_grandpa/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "celestial_girl",
+    "displayName": "Celestial Girl",
+    "category": "Anime",
+    "monogram": "CG",
+    "accentRgb": 11032055,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_60.xA0qORihkXBwKCoJ",
+        "plainBytes": 2643349,
+        "path": "Models/celestial_girl/optionalab_avatar_60.xA0qORihkXBwKCoJ"
+      }
+    ]
+  },
+  {
+    "id": "chingum_classic",
+    "displayName": "Chingum Classic",
+    "category": "Cartoon",
+    "monogram": "CH",
+    "accentRgb": 16096779,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/chingum_classic/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "chingum_sir",
+    "displayName": "Chingum Sir",
+    "category": "Cartoon",
+    "monogram": "CS",
+    "accentRgb": 16347926,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/chingum_sir.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/chingum_sir/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "cid_acp",
+    "displayName": "Cid Acp",
+    "category": "Iconic",
+    "monogram": "AC",
+    "accentRgb": 3900150,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/cid_acp.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/cid_acp/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "crimson_suit",
+    "displayName": "Crimson Suit",
+    "category": "Action",
+    "monogram": "CS",
+    "accentRgb": 14427686,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/crimson_suit/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "cristina_detective",
+    "displayName": "Cristina Detective",
+    "category": "Action",
+    "monogram": "CD",
+    "accentRgb": 15680580,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_49.yGSC8IgZ2FVY8x7l",
+        "plainBytes": 1169984,
+        "path": "Models/cristina_detective/optionalab_avatar_49.yGSC8IgZ2FVY8x7l"
+      }
+    ]
+  },
+  {
+    "id": "cute_blue_girl",
+    "displayName": "Cute Blue Girl",
+    "category": "Anime",
+    "monogram": "CB",
+    "accentRgb": 3718648,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/cute_blue_girl.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/cute_blue_girl/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "cyber_variant_68",
+    "displayName": "Cyber Variant 68",
+    "category": "Sci-Fi",
+    "monogram": "C6",
+    "accentRgb": 440020,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/cyber_variant_68/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "dr_doofenshmirtz",
+    "displayName": "Dr Doofenshmirtz",
+    "category": "Cartoon",
+    "monogram": "DF",
+    "accentRgb": 1096065,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/dr_doofenshmirtz/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "dr_jhatka",
+    "displayName": "Dr Jhatka",
+    "category": "Cartoon",
+    "monogram": "DJ",
+    "accentRgb": 1096065,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/dr_jhatka.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/dr_jhatka/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "enderman",
+    "displayName": "Enderman",
+    "category": "Sci-Fi",
+    "monogram": "EM",
+    "accentRgb": 11032055,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/enderman/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "gangster_boss",
+    "displayName": "Gangster Boss",
+    "category": "Iconic",
+    "monogram": "GB",
+    "accentRgb": 15381256,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/gangster_boss/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "goku",
+    "displayName": "Goku",
+    "category": "Anime",
+    "monogram": "GK",
+    "accentRgb": 16347926,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/goku/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "green_goblin",
+    "displayName": "Green Goblin",
+    "category": "Cartoon",
+    "monogram": "GG",
+    "accentRgb": 2278750,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/green_goblin/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "hazmat_spec",
+    "displayName": "Hazmat Spec",
+    "category": "Action",
+    "monogram": "HS",
+    "accentRgb": 3718648,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/hazmat_spec.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/hazmat_spec/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "hulk",
+    "displayName": "Hulk",
+    "category": "Action",
+    "monogram": "HK",
+    "accentRgb": 2278750,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/hulk/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "malfoy_chibi",
+    "displayName": "Malfoy Chibi",
+    "category": "Anime",
+    "monogram": "MC",
+    "accentRgb": 11032055,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/malfoy_chibi.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/malfoy_chibi/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "maria_paladin",
+    "displayName": "Maria Paladin",
+    "category": "Action",
+    "monogram": "MP",
+    "accentRgb": 15381256,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_60.xA0qORihkXBwKCoJ",
+        "plainBytes": 2643349,
+        "path": "Models/maria_paladin/optionalab_avatar_60.xA0qORihkXBwKCoJ"
+      }
+    ]
+  },
+  {
+    "id": "mario",
+    "displayName": "Mario",
+    "category": "Cartoon",
+    "monogram": "MR",
+    "accentRgb": 15680580,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/mario.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/mario/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "mario_max",
+    "displayName": "Mario Max",
+    "category": "Cartoon",
+    "monogram": "MM",
+    "accentRgb": 3900150,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/mario_max/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "minimalist_palette",
+    "displayName": "Minimalist Palette",
+    "category": "Custom",
+    "monogram": "MN",
+    "accentRgb": 9741240,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/minimalist_palette/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "motu",
+    "displayName": "Motu",
+    "category": "Cartoon",
+    "monogram": "MT",
+    "accentRgb": 16347926,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/motu.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/motu/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "motu_classic",
+    "displayName": "Motu Classic",
+    "category": "Cartoon",
+    "monogram": "MC",
+    "accentRgb": 15680580,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/motu_classic/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "patlu_yellow",
+    "displayName": "Patlu Yellow",
+    "category": "Cartoon",
+    "monogram": "PT",
+    "accentRgb": 15381256,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/patlu_yellow/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "pink_panther",
+    "displayName": "Pink Panther",
+    "category": "Cartoon",
+    "monogram": "PP",
+    "accentRgb": 15485081,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/pink_panther.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/pink_panther/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "police_005",
+    "displayName": "Police 005",
+    "category": "Action",
+    "monogram": "P5",
+    "accentRgb": 2450411,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/police_005.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/police_005/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "rabbit",
+    "displayName": "Rabbit",
+    "category": "Cartoon",
+    "monogram": "RB",
+    "accentRgb": 16007006,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/rabbit.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/rabbit/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "rahul_gandhi",
+    "displayName": "Rahul Gandhi",
+    "category": "Iconic",
+    "monogram": "RG",
+    "accentRgb": 440020,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/rahul_gandhi.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/rahul_gandhi/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "raju",
+    "displayName": "Raju",
+    "category": "Cartoon",
+    "monogram": "RJ",
+    "accentRgb": 15381256,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/raju.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/raju/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "rope_hero",
+    "displayName": "Rope Hero",
+    "category": "Action",
+    "monogram": "RH",
+    "accentRgb": 3718648,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/rope_hero.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/rope_hero/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "shadow_hedgehog",
+    "displayName": "Shadow Hedgehog",
+    "category": "Sci-Fi",
+    "monogram": "SH",
+    "accentRgb": 14427686,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/shadow_hedgehog/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "sheru_bhai",
+    "displayName": "Sheru Bhai",
+    "category": "Action",
+    "monogram": "SB",
+    "accentRgb": 16096779,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/sheru_bhai.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_70.Z4uWAqYQaS9b9UFjjFjXpBTnuKQ~3D",
+        "plainBytes": 1602640,
+        "path": "Models/sheru_bhai/optionalab_avatar_70.Z4uWAqYQaS9b9UFjjFjXpBTnuKQ~3D"
+      }
+    ]
+  },
+  {
+    "id": "shinchan",
+    "displayName": "Shinchan",
+    "category": "Cartoon",
+    "monogram": "SC",
+    "accentRgb": 15680580,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/shinchan/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "sonic_blue",
+    "displayName": "Sonic Blue",
+    "category": "Sci-Fi",
+    "monogram": "SN",
+    "accentRgb": 2450411,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/sonic_blue.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/sonic_blue/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "sonic_classic",
+    "displayName": "Sonic Classic",
+    "category": "Sci-Fi",
+    "monogram": "SO",
+    "accentRgb": 2450411,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/sonic_classic/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "terrifire",
+    "displayName": "Terrifire",
+    "category": "Action",
+    "monogram": "TF",
+    "accentRgb": 14427686,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/terrifire.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/terrifire/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "thalapathy_vijay",
+    "displayName": "Thalapathy Vijay",
+    "category": "Iconic",
+    "monogram": "TV",
+    "accentRgb": 16096779,
+    "isNew": true,
+    "icon": "Assets/ModelIcons/thalapathy_vijay.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/thalapathy_vijay/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "the_boss",
+    "displayName": "The Boss",
+    "category": "Action",
+    "monogram": "TB",
+    "accentRgb": 16096779,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/the_boss.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/the_boss/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "vecna_monster",
+    "displayName": "Vecna Monster",
+    "category": "Sci-Fi",
+    "monogram": "VN",
+    "accentRgb": 15680580,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/vecna_monster/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "vegeta",
+    "displayName": "Vegeta",
+    "category": "Anime",
+    "monogram": "VG",
+    "accentRgb": 6514417,
+    "isNew": false,
+    "icon": "Assets/ModelIcons/vegeta.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/vegeta/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "vegeta_saiyan",
+    "displayName": "Vegeta Saiyan",
+    "category": "Anime",
+    "monogram": "VS",
+    "accentRgb": 6514417,
+    "isNew": true,
+    "icon": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
+        "plainBytes": 1856081,
+        "path": "Models/vegeta_saiyan/optionalab_avatar_68.imO8f0cC88zrHTMN"
+      }
+    ]
+  },
+  {
+    "id": "vera_mani",
+    "displayName": "Vera Mani",
+    "category": "Iconic",
+    "monogram": "VM",
+    "accentRgb": 3718648,
+    "isNew": true,
+    "icon": "Assets/ModelIcons/vera_mani.png",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/vera_mani/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  }
+]
