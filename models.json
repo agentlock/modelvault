@@ -588,6 +588,23 @@
     ]
   },
   {
+    "id": "prabhas",
+    "displayName": "Prabhas",
+    "category": "Custom",
+    "monogram": "PR",
+    "accentRgb": 3718648,
+    "isNew": true,
+    "icon": "Assets/ModelIcons/prabhas.png",
+    "iconHash": "bc90620bc93b",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1981533,
+        "path": "Models/prabhas/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
     "id": "rabbit",
     "displayName": "Rabbit",
     "category": "Cartoon",
