@@ -282,6 +282,23 @@
     ]
   },
   {
+    "id": "doctor_doom",
+    "displayName": "Doctor Doom",
+    "category": "Custom",
+    "monogram": "DO",
+    "accentRgb": 3718648,
+    "isNew": true,
+    "icon": "Assets/ModelIcons/doctor_doom.png",
+    "iconHash": "17636c5e0ba6",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "path": "Models/doctor_doom/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
     "id": "dr_doofenshmirtz",
     "displayName": "Dr Doofenshmirtz",
     "category": "Cartoon",
