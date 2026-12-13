@@ -456,7 +456,7 @@
       {
         "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMN",
         "plainBytes": 1856081,
-        "bundleHash": "eec13d394356",
+        "bundleHash": "d9fe8c5cc648",
         "path": "Models/hulk/optionalab_avatar_68.imO8f0cC88zrHTMN"
       }
     ]
@@ -854,6 +854,24 @@
         "plainBytes": 1856081,
         "bundleHash": "fbe4a57f2a58",
         "path": "Models/thalapathy_vijay/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
+    "id": "thanos",
+    "displayName": "Thanos",
+    "category": "Custom",
+    "monogram": "TH",
+    "accentRgb": 3718648,
+    "isNew": true,
+    "icon": "Assets/ModelIcons/thanos.png",
+    "iconHash": "e2e93b9fa8c8",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "bundleHash": "4969a5878dff",
+        "path": "Models/thanos/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
       }
     ]
   },
