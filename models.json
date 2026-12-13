@@ -822,6 +822,24 @@
     ]
   },
   {
+    "id": "spider_man",
+    "displayName": "Spider Man",
+    "category": "Custom",
+    "monogram": "SP",
+    "accentRgb": 3718648,
+    "isNew": true,
+    "icon": "",
+    "iconHash": "",
+    "entries": [
+      {
+        "bundleFileName": "optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D",
+        "plainBytes": 1856081,
+        "bundleHash": "4168f3e2e6e1",
+        "path": "Models/spider_man/optionalab_avatar_68.imO8f0cC88zrHTMNAmUIAykfrak~3D"
+      }
+    ]
+  },
+  {
     "id": "terrifire",
     "displayName": "Terrifire",
     "category": "Action",
